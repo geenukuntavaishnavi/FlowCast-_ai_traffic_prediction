@@ -1,0 +1,8 @@
+{
+  "mae": 48.17,
+  "rmse": 59.69,
+  "r2": 0.8916,
+  "test_rows": 1200,
+  "training_rows": 4800,
+  "data_note": "Metrics are based on synthetic demo data unless you replace it."
+}
